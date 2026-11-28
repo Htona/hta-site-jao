@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h1>Login</h1>
+
+        <div class="mb-3">
+            <label for="usuario" class="form-label">
+                Usuário
+            </label>
+
+            <input 
+                type="text" 
+                id="usuario" 
+                class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label for="senha" class="form-label">
+                Senha
+            </label>
+
+            <input 
+                type="password" 
+                id="senha" 
+                class="form-control">
+        </div>
+
+        <button 
+            type="button" 
+            class="btn btn-primary"
+            onclick="fazerLogin()">
+
+            Entrar
+
+        </button>
+
+        <p id="mensagem"></p>
+
+    </div>
+
+
+    <script>
+
+        function fazerLogin() {
+
+            let usuario = document.getElementById("usuario").value;
+
+            let senha = document.getElementById("senha").value;
+
+
+            if (usuario === "admin" && senha === "1234") {
+
+                document.getElementById("mensagem").innerHTML =
+                    "Login realizado com sucesso!";
+
+                document.getElementById("mensagem").style.color =
+                    "green";
+
+            } else {
+
+                document.getElementById("mensagem").innerHTML =
+                    "Usuário ou senha incorretos!";
+
+                document.getElementById("mensagem").style.color =
+                    "red";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

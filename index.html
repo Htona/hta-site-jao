@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Músicas para todos - Spotify</title>
+
+  <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/estilo.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+  <!-- MENU -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top bg-opacity-50 navbar-custom">
+      <div class="container">
+
+        <a class="navbar-brand" href="#">
+          <img src="imagens/spotify.svg" width="142" alt="Spotify">
+        </a>
+
+        <button class="navbar-toggler border-white" type="button"
+          data-bs-toggle="collapse" data-bs-target="#navegacao">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navegacao">
+          <ul class="navbar-nav">
+
+            <li class="nav-item">
+              <a class="nav-link" href="">Premium</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="">Ajuda</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="">Baixar</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="">Inscrever-se</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="btn btn-outline-light" href="login.html">Entrar</a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- CAPA -->
+  <section class="vh-100 d-flex align-items-center text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+
+          <div id="carousel-home" class="carousel slide">
+            <div class="carousel-inner">
+
+              <div class="carousel-item">
+                <h1 class="text-white destaque">Música para todos</h1>
+
+                <a href="#" class="btn btn-custom btn-roxo mb-2 mb-sm-0">
+                  Aproveite o Spotify Free
+                </a>
+
+                <a href="#" class="btn btn-custom btn-branco">
+                  Obter o Spotify Premium
+                </a>
+              </div>
+
+              <div class="carousel-item active">
+                <h1 class="text-white destaque">As melhores do Jão</h1>
+
+                <a href="#" class="btn btn-custom btn-branco">
+                  <i class="bi bi-music-note-beamed"></i>
+                  Ouça agora
+                </a>
+              </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+              data-bs-slide="prev" data-bs-target="#carousel-home">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+              data-bs-slide="next" data-bs-target="#carousel-home">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁLBUNS E INFORMAÇÕES -->
+  <section id="servicos" class="bg-white py-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-6">
+
+          <div class="row mb-4">
+
+            <div class="col-lg-6 item" data-nome="Anti-Herói">
+              <img src="imagens/img1.jpg" class="img-fluid"
+                alt="Anti-Herói" data-pagina="album-anti-heroi.html">
+            </div>
+
+            <div class="col-lg-6 item" data-nome="Pirata">
+              <img src="imagens/img2.jpg" class="img-fluid"
+                alt="Pirata" data-pagina="album-pirata.html">
+            </div>
+
+          </div>
+
+          <div class="row">
+
+            <div class="col-lg-6 item" data-nome="Super">
+              <img src="imagens/img3.jpg" class="img-fluid"
+                alt="Super" data-pagina="album-super.html">
+            </div>
+
+            <div class="col-lg-6 item" data-nome="Memórias Postumas">
+              <img src="imagens/img4.jpg" class="img-fluid"
+                alt="Memórias Postumas" data-pagina="album-memórias-postumas.html">
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+          <h2 class="display-2">O que o Jão tem?</h2>
+
+          <h3 class="display-3">Molho!</h3>
+          <p>
+            Uma mistura de melodias expressivas, sentimentos intensos
+            e autenticidade que faz cada música ter sua própria identidade.
+          </p>
+
+          <h3 class="display-3">Cunt!</h3>
+          <p>
+            O divo é inspiração no quesito originalidade.
+            Jão é um dos artistas que mais quebra recordes!
+          </p>
+
+          <h3 class="display-3">Conceito!</h3>
+          <p>
+            Cada álbum representa uma fase diferente de sua vida.
+            Explore os elementos por trás de cada álbum.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section id="recursos" class="py-5">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-4">
+
+          <h2 class="display-3">Fácil</h2>
+
+          <h5 class="display-5">Buscar</h5>
+          <p>Já sabe o que quer escutar? É só procurar e apertar o play.</p>
+
+          <h5 class="display-5">Navegar</h5>
+          <p>
+            Veja os novos lançamentos, o que está bombando nas paradas
+            e as melhores playlists para o seu momento.
+          </p>
+
+          <h5 class="display-5">Descobrir</h5>
+          <p>
+            Curta músicas novas toda segunda-feira com uma playlist
+            personalizada pra você. Ou relaxe e curta uma das rádios.
+          </p>
+
+        </div>
+
+        <div class="col-lg-8">
+          <div class="row rotacionar">
+
+            <div class="col-lg-6">
+              <img src="imagens/iphone1.png" class="img-fluid" alt="Spotify no celular">
+            </div>
+
+            <div class="col-lg-6">
+              <img src="imagens/iphone2.png" class="img-fluid" alt="Spotify no celular">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULÁRIO DE MENSAGENS FIREBASE -->
+  <section id="contato" class="py-5 bg-white">
+    <div class="container">
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <h2 class="display-4 text-center mb-3">
+            Fale com a gente!
+          </h2>
+
+          <p class="text-center mb-4">
+            Compartilhe sua opinião sobre o universo do Jão.
+            Queremos saber o que você pensa!
+          </p>
+
+          <form id="formulario">
+
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input type="text" class="form-control"
+                id="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" class="form-control"
+                id="email" placeholder="Digite seu e-mail" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea class="form-control" id="mensagem"
+                rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            </div>
+
+            <div class="text-center">
+              <button type="submit" class="btn btn-dark px-5">
+                Enviar
+              </button>
+            </div>
+
+          </form>
+
+          <p id="aviso" class="text-center mt-3"></p>
+
+          <hr class="my-5">
+
+          <!-- MENSAGENS RECEBIDAS -->
+          <h3 class="text-center mb-4">Mensagens recebidas</h3>
+
+          <ul id="lista" class="list-group">
+          </ul>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="bg-black py-5 position-relative">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-2">
+          <a href="#">
+            <img src="imagens/spotify.svg" width="142" alt="Spotify">
+          </a>
+        </div>
+
+        <div class="col-md-2">
+          <h5 class="text-uppercase text-white">company</h5>
+
+          <ul class="navbar-nav navbar-dark navbar-custom">
+            <li class="nav-item"><a class="nav-link" href="">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Empregos</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Imprensa</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Novidades</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h5 class="text-uppercase text-white">comunidade</h5>
+
+          <ul class="navbar-nav navbar-dark navbar-custom">
+            <li class="nav-item"><a class="nav-link" href="">Artistas</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Desenvolvedores</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Marcas</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2">
+          <h5 class="text-uppercase text-white">links uteis</h5>
+
+          <ul class="navbar-nav navbar-dark navbar-custom">
+            <li class="nav-item"><a class="nav-link" href="">Ajuda</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Presentes</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Player na web</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <div class="d-flex justify-content-end gap-3">
+
+            <a href="https://www.instagram.com/spotify/"
+              target="_blank" class="text-white">
+              <i class="bi bi-instagram fs-2"></i>
+            </a>
+
+            <a href="https://x.com/spotify"
+              target="_blank" class="text-white">
+              <i class="bi bi-twitter-x fs-2"></i>
+            </a>
+
+            <a href="https://www.facebook.com/Spotify/"
+              target="_blank" class="text-white">
+              <i class="bi bi-facebook fs-2"></i>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Seleciona todas as imagens da galeria
+    const imagens = document.querySelectorAll(".item img");
+
+    // Percorre todas as imagens
+    imagens.forEach(function (imagem) {
+
+      // Detecta o clique em cada imagem
+      imagem.addEventListener("click", function () {
+
+        // Exibe uma mensagem com o nome da imagem
+        alert("Você selecionou: " + imagem.alt);
+
+        // Abre a página do álbum
+        window.location.href = imagem.dataset.pagina;
+
+      });
+
+    });
+  </script>
+
+  <!-- CONEXÃO COM FIREBASE -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+/*
+* 
+* @author Jamilton Damasceno
+*/
+body {
+    background: url(../imagens/capa.png),
+        url(../imagens/ruido.png),
+        linear-gradient(50deg, #ff4169, #7c26f8);
+    background-attachment: fixed;
+}
+
+.navbar-custom .nav-link {
+    color: white;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #8bf0e1;
+}
+
+.rotacionar {
+    transform: rotate(30deg);
+    padding-left: 80px;
+}
+
+/* Tipografia */
+.btn-custom {
+    color: white;
+    border-radius: 50px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+}
+
+.btn-roxo {
+    background-color: #7c25f8;
+}
+
+.btn-roxo:hover {
+    background-color: #6707e3;
+    color: white;
+}
+
+.btn-branco {
+    border: 2px solid white;
+}
+
+.btn-branco:hover {
+    background-color: white;
+    color: black;
+}
+
+h1.destaque {
+    font-size: clamp(2rem, 10vw, 6rem);
+}
+
+#servicos h2,
+h3 {
+    color: #6f42c1;
+}
+
+#recursos {
+    color: white;
+}
+
+#recursos h5 {
+    color: #9bf0e1;
+}
+
+/* Galeria de álbuns (clique) */
+.item {
+    position: relative;
+    transition: transform .3s;
+}
+
+.item img {
+    display: block;
+    cursor: pointer;
+}
+
+/* Camada escura com desfoque e o nome do álbum (vem do atributo data-nome) */
+.item::after {
+    content: attr(data-nome);
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: calc(var(--bs-gutter-x) * .5);
+    right: calc(var(--bs-gutter-x) * .5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    background: rgba(0, 0, 0, .55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    opacity: 0;
+    transition: opacity .3s;
+    pointer-events: none; /* o clique passa direto para a imagem */
+}
+
+.item:hover {
+    transform: translateY(-8px); /* o bloquinho sobe */
+}
+
+.item:hover::after {
+    opacity: 1;
+}
+
+/* Banner das páginas de álbum */
+.banner-album {
+    min-height: 100vh;
+    padding: 110px 0 60px;
+    background:
+        linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .65)),
+        var(--capa) center / cover no-repeat;
+}
+
+.banner-album .ano {
+    color: #9bf0e1;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.banner-album img {
+    border-radius: 12px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .6);
+}
